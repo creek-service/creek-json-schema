@@ -21,7 +21,7 @@ plugins {
 val jacksonVersion = property("jacksonVersion") as String
 
 dependencies {
-    implementation("com.networknt:json-schema-validator:3.0.8")
+    implementation("com.networknt:json-schema-validator:3.0.9")
     implementation("tools.jackson.core:jackson-databind:$jacksonVersion")
     implementation("tools.jackson.dataformat:jackson-dataformat-yaml:$jacksonVersion")
 }
